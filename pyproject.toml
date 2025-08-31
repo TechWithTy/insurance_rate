@@ -1,0 +1,10 @@
+[project]
+name = "insurance-rate-canopy"
+version = "0.1.0"
+description = "Canopy insurance policy integration for the backend app"
+requires-python = ">=3.10"
+
+[tool.insurance_rate]
+provider = "canopy"
+routes_module = "app.core.third_party_integrations.insurance_rate.api.routes"
+client_class = "app.core.third_party_integrations.insurance_rate.client.InsuranceRateClient"
